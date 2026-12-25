@@ -30,6 +30,7 @@ this software is not supported by the LanguageTool team.**
 * [pyLanguagetool](https://github.com/Findus23/pyLanguagetool), command-line tool for using the JSON API
 * [LTeX+ Extension for VS Code (Visual Studio Code)](https://ltex-plus.github.io/ltex-plus), Grammar/Spell Checker Using LanguageTool with Support for LaTeX, Markdown, and Others. Other ways to [check LaTeX](https://dev.languagetool.org/checking-la-tex-with-languagetool).
 * [TeXtidote](https://github.com/sylvainhalle/textidote), a correction tool for LaTeX documents and other formats.  Other ways to [check LaTeX](https://dev.languagetool.org/checking-la-tex-with-languagetool).  
+* [Textarea Proofreader](https://arabybot.com/tools/arabic-proofreader?lang=en) - adds a check button and underlines to any `<textarea>` of a web page, with extra corrections for everyday Arabic, works with the public API or a self-hosted LT server ([source code](https://github.com/arabybot/textarea-proofreader))
 * [vim-LanguageTool](https://github.com/dpelle/vim-LanguageTool)
 * [vim-grammarous](https://github.com/rhysd/vim-grammarous)
 * [Eloquent Linux application](https://flathub.org/apps/re.sonny.Eloquent)
